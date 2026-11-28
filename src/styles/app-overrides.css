@@ -1,0 +1,47 @@
+.logo {
+  text-decoration: none;
+}
+
+.hero-slide {
+  pointer-events: none;
+}
+
+.hero-slide.active {
+  pointer-events: auto;
+}
+
+.hero-overlay {
+  z-index: 1;
+}
+
+.hero-cards,
+.slider-dots {
+  z-index: 4;
+}
+
+.slider-dot {
+  border: 0;
+  cursor: pointer;
+}
+
+.booking-page .booking-status {
+  display: block;
+}
+
+.booking-page .booking-status:empty {
+  display: none;
+}
+
+.booking-page .booking-status.is-success {
+  display: block;
+}
+
+.homepage-courses-slider .courses-grid {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .homepage-courses-slider .courses-grid {
+    scroll-behavior: auto;
+  }
+}

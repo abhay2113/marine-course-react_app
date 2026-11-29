@@ -468,10 +468,10 @@ export default function App() {
       <RouteScrollManager />
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/courses/basic" element={<CourseCategoryPage categoryKey="basic" />} />
-        <Route path="/courses/advance" element={<CourseCategoryPage categoryKey="advance" />} />
-        <Route path="/courses/value" element={<CourseCategoryPage categoryKey="value" />} />
-        <Route path="/course/:courseId" element={<CourseDetailPage />} />
+        <Route path="/basic" element={<CourseCategoryPage categoryKey="basic" />} />
+        <Route path="/advance" element={<CourseCategoryPage categoryKey="advance" />} />
+        <Route path="/value" element={<CourseCategoryPage categoryKey="value" />} />
+        <Route path="/:courseId" element={<CourseDetailPage />} />
         <Route path="/booking" element={<BookingPage />} />
         <Route path="/login" element={<AuthPage />} />
         <Route path="/register" element={<AuthPage register />} />

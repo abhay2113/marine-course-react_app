@@ -6,7 +6,7 @@ export default function CourseCard({ id, course }) {
   return (
     <Link
       className="course-card-link"
-      to={`/course/${encodeURIComponent(id)}`}
+      to={`/${encodeURIComponent(id)}`}
       aria-label={`${course.bookingName}. Duration: ${course.duration}. Fee: ${course.fee}.`}
     >
       <article

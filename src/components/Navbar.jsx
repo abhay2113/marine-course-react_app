@@ -48,9 +48,9 @@ export default function Navbar() {
               className={`dropdown-menu${coursesOpen ? " show" : ""}`}
               id="coursesDropdown"
             >
-              <li><Link to="/courses/basic" onClick={closeMenu}>Basic Modular Courses</Link></li>
-              <li><Link to="/courses/advance" onClick={closeMenu}>Advance Modular Course</Link></li>
-              <li><Link to="/courses/value" onClick={closeMenu}>Value Added Course</Link></li>
+              <li><Link to="/basic" onClick={closeMenu}>Basic Modular Courses</Link></li>
+              <li><Link to="/advance" onClick={closeMenu}>Advance Modular Course</Link></li>
+              <li><Link to="/value" onClick={closeMenu}>Value Added Course</Link></li>
             </ul>
           </li>
           <li>

@@ -152,7 +152,7 @@ function Hero() {
         ))}
       </div>
       <div className="hero-cards">
-        <Link className="hero-card yellow" to="/courses/advance">
+        <Link className="hero-card yellow" to="/advance">
           <div className="hero-icon" aria-hidden="true">🚢</div>
           <div>
             <small>ADVANCE MODULAR</small>
@@ -161,7 +161,7 @@ function Hero() {
           </div>
           <div className="round-arrow" aria-hidden="true">→</div>
         </Link>
-        <Link className="hero-card blue" to="/courses/value">
+        <Link className="hero-card blue" to="/value">
           <div className="hero-icon" aria-hidden="true">📦</div>
           <div>
             <small>VALUE ADDED</small>
@@ -270,7 +270,7 @@ function CourseSlider() {
               {courses.map((course, index) => (
                 <Link
                   className="course-card-link"
-                  to={`/course/${encodeURIComponent(course.id)}`}
+                  to={`/${encodeURIComponent(course.id)}`}
                   key={course.id}
                   aria-label={`${course.name}. Duration: ${course.duration}. Fee: ${course.fee}. Course type: ${course.category}.`}
                 >
@@ -468,13 +468,13 @@ export default function App() {
       <RouteScrollManager />
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/courses/basic" element={<CourseCategoryPage categoryKey="basic" />} />
-        <Route path="/courses/advance" element={<CourseCategoryPage categoryKey="advance" />} />
-        <Route path="/courses/value" element={<CourseCategoryPage categoryKey="value" />} />
-        <Route path="/course/:courseId" element={<CourseDetailPage />} />
+        <Route path="/basic" element={<CourseCategoryPage categoryKey="basic" />} />
+        <Route path="/advance" element={<CourseCategoryPage categoryKey="advance" />} />
+        <Route path="/value" element={<CourseCategoryPage categoryKey="value" />} />
         <Route path="/booking" element={<BookingPage />} />
         <Route path="/login" element={<AuthPage />} />
         <Route path="/register" element={<AuthPage register />} />
+        <Route path="/:courseId" element={<CourseDetailPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>

@@ -3,5 +3,6 @@
   "framework": "vite",
   "outputDirectory": "dist",
   "cleanUrls": true,
-  "rewrites": [{ "source": "/:path*", "destination": "/index.html" }]
+ 
+  "rewrites": [{ "source": "/(.*)", "destination": "/" }]
 }

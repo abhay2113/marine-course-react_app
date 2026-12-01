@@ -497,6 +497,11 @@ function RouteScrollManager() {
 }
 
 function HomePage() {
+  useEffect(() => {
+    document.title =
+      "Marine Courses | Abhay International Institute of Marine Technology";
+  }, []);
+
   return (
     <>
       <Navbar />

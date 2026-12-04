@@ -93,12 +93,12 @@ export default function BookingPage() {
       <header className="booking-header">
         <div className="topbar">
           <Link className="logo" to="/" aria-label="MarineCourse home">
-            Marine<span>Course</span>
+            Marine<span>CourseBooking</span>
           </Link>
           <div className="contact-info">
             <a className="contact-box" href="mailto:support@globalmove.com">
               <small>Mail at</small>
-              <p>support@globalmove.com</p>
+              <p>support@marinecoursebooking.com</p>
             </a>
             <a className="contact-box" href="tel:+919151745693">
               <small>Call us</small>
@@ -190,7 +190,7 @@ export default function BookingPage() {
         </form>
       </main>
       <footer className="booking-footer">
-        <p>© 2026 MarineCourse. All Rights Reserved.</p>
+        <p>© 2026 Marine Course Booking. All Rights Reserved.</p>
       </footer>
     </div>
   );

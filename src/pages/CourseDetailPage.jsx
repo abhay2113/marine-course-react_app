@@ -15,8 +15,8 @@ export default function CourseDetailPage() {
 
   useEffect(() => {
     document.title = course
-      ? `${course.bookingName} | MarineCourse`
-      : "Course details unavailable | MarineCourse";
+      ? `${course.bookingName} | Marine Course Booking`
+      : "Course details unavailable | Marine Course Booking";
   }, [course]);
 
   async function sendEnquiry(event) {

@@ -15,7 +15,7 @@ export default function Navbar() {
     <header>
       <nav className="navbar" aria-label="Main navigation">
         <Link className="logo" to="/" onClick={closeMenu}>
-          Marine<span>Course</span>
+          Marine<span>CourseBooking</span>
         </Link>
         <button
           className="menu"

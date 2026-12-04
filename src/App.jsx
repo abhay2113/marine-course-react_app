@@ -38,7 +38,7 @@ const heroSlides = [
   {
     image: maritimeShipImage,
     alt: "Ship at sea representing maritime careers",
-    badge: "ABHAY INTERNATIONAL INSTITUTE OF MARINE TECHNOLOGY",
+    badge: "MARITIME TRAINING & CAREER DEVELOPMENT",
     title: "Your gateway to a successful maritime career",
     description:
       "Develop maritime knowledge and practical skills with advanced modular and value-added courses for seafarers.",
@@ -499,7 +499,7 @@ function RouteScrollManager() {
 function HomePage() {
   useEffect(() => {
     document.title =
-      "Marine Courses | Abhay International Institute of Marine Technology";
+      "Marine Courses Booking | Maritime Training for Seafarers";
   }, []);
 
   return (

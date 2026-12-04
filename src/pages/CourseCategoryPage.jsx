@@ -55,7 +55,7 @@ export default function CourseCategoryPage({ categoryKey }) {
   );
 
   useEffect(() => {
-    document.title = `${page.title} | MarineCourse`;
+    document.title = `${page.title} | Marine Course Booking`;
     const timer = window.setInterval(() => {
       setActiveSlide((current) => (current + 1) % heroImages.length);
     }, 4000);
@@ -74,7 +74,7 @@ export default function CourseCategoryPage({ categoryKey }) {
             </div>
           ))}
           <div className="course-hero-content">
-            <div className="badge">ABHAY INTERNATIONAL INSTITUTE OF MARINE TECHNOLOGY</div>
+            <div className="badge">MARITIME TRAINING & CAREER DEVELOPMENT</div>
             <h1>{page.heading} <span>Course{categoryKey === "value" ? "s" : ""}</span></h1>
             <p>{page.description}</p>
             <div className="buttons">

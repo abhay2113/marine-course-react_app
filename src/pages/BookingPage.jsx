@@ -29,7 +29,7 @@ export default function BookingPage() {
   const [sending, setSending] = useState(false);
 
   useEffect(() => {
-    document.title = "Book Course | MarineCourse";
+    document.title = "Book Course | Marine Course Booking";
   }, []);
 
   const availableCourses = useMemo(() => {

@@ -7,7 +7,7 @@ export default function AuthPage({ register = false }) {
   const [submitting, setSubmitting] = useState(false);
 
   useEffect(() => {
-    document.title = `${register ? "Register" : "Login"} | MarineCourse`;
+    document.title = `${register ? "Register" : "Login"} | Marine Course Booking`;
   }, [register]);
 
   async function handleSubmit(event) {

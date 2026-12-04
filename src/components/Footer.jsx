@@ -8,7 +8,7 @@ export default function Footer() {
       <footer>
         <div className="footer-grid">
           <div>
-            <h3>Abhay International Institute of Marine Technology</h3>
+            <h3>Marine Courses Booking</h3>
             <p>
               Maritime training courses for seafarers and aspiring maritime
               professionals.
@@ -34,7 +34,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="copyright">
-          © 2026 Abhay International Institute of Marine Technology. All Rights
+          © 2026 Marine Courses Booking. All Rights
           Reserved.
         </div>
       </footer>

@@ -4,8 +4,8 @@ import courseData from "../data/courseData.js";
 import emailjs, { emailConfig } from "../lib/email.js";
 
 const categories = {
-  "Basic Modular Course": "Basic Modular",
-  "Advance Modular Course": "Advance Modular",
+  // "Basic Modular Course": "Basic Modular",
+  // "Advance Modular Course": "Advance Modular",
   "Value Added Course": "Value Added",
   "DG Approved Course": ["Basic Modular", "Advance Modular"],
 };

@@ -15,7 +15,7 @@ export default function Navbar() {
     <header>
       <nav className="navbar" aria-label="Main navigation">
         <Link className="logo" to="/" onClick={closeMenu}>
-          Marine<span>CourseBooking</span>
+          MARINE<span>COURSEBOOKING</span>
         </Link>
         <button
           className="menu"
@@ -31,18 +31,34 @@ export default function Navbar() {
         <ul className={`nav-links${menuOpen ? " active" : ""}`}>
           <li>
             <HomeSectionLink sectionId="home" onClick={closeMenu}>
-              Home
+              HOME
             </HomeSectionLink>
           </li>
-          <li className="dropdown">
+          <li
+            className="dropdown"
+            onMouseEnter={() => {
+              if (!window.matchMedia("(max-width: 800px)").matches) {
+                setCoursesOpen(true);
+              }
+            }}
+            onMouseLeave={() => {
+              if (!window.matchMedia("(max-width: 800px)").matches) {
+                setCoursesOpen(false);
+              }
+            }}
+          >
             <button
               className="dropdown-toggle"
               type="button"
               aria-expanded={coursesOpen}
               aria-controls="coursesDropdown"
-              onClick={() => setCoursesOpen((open) => !open)}
+              onClick={() =>
+                window.matchMedia("(max-width: 800px)").matches
+                  ? setCoursesOpen((open) => !open)
+                  : setCoursesOpen(true)
+              }
             >
-              Courses <span className="arrow" aria-hidden="true">▾</span>
+              COURSES <span className="arrow" aria-hidden="true">▾</span>
             </button>
             <ul
               className={`dropdown-menu${coursesOpen ? " show" : ""}`}
@@ -54,11 +70,11 @@ export default function Navbar() {
             </ul>
           </li>
           <li>
-            <Link to="/booking" onClick={closeMenu}>Online Booking</Link>
+            <Link to="/booking" onClick={closeMenu}>ONLINE BOOKING</Link>
           </li>
           <li>
             <HomeSectionLink sectionId="why" onClick={closeMenu}>
-              Why Us
+              WHY US
             </HomeSectionLink>
           </li>
         </ul>

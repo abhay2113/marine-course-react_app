@@ -109,10 +109,12 @@ export default function BookingPage() {
         </div>
       </header>
       <div className="notice">
-        PLEASE MAKE SURE YOUR DETAILS <span>ARE CORRECT BEFORE BOOKING</span>
+         <span>PLEASE MAKE SURE YOUR DETAILS ARE CORRECT BEFORE BOOKING</span>
       </div>
       <main className="page">
+        <p className="page-kicker">MARINE TRAINING &amp; CERTIFICATION</p>
         <h1 className="page-title">Book Course</h1>
+        <p className="page-subtitle">Choose your course and provide your details to<br className="desktop-break" /> request a booking.</p>
         <form className="booking-box" onSubmit={submitBooking}>
           <div className="booking-grid">
             <section className="booking-column">
@@ -149,6 +151,11 @@ export default function BookingPage() {
               <div className="form-group">
                 <label htmlFor="fee">Fee (INR)</label>
                 <input id="fee" value={selectedCourse?.fee === "Contact us" ? "To be confirmed" : selectedCourse?.fee || ""} placeholder="Select course" readOnly />
+                <p className="fee-note">Course fees are confirmed by the academy when<br className="desktop-break" /> your booking is reviewed.</p>
+              </div>
+              <div className="booking-note">
+                <strong>Booking note</strong>
+                <p>Your course and batch request will be shown in the confirmation. The academy will contact you about availability and fees.</p>
               </div>
             </section>
             <section className="booking-column">

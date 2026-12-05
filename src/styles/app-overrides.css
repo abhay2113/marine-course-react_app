@@ -651,6 +651,10 @@ footer p,
     font-size: 13px;
   }
 
+  .booking-page .booking-header a[href^="tel:"] p {
+    white-space: nowrap;
+  }
+
   .booking-page .booking-header .home-btn {
     min-width: 73px;
     min-height: 40px;

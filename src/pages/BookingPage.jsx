@@ -98,7 +98,7 @@ export default function BookingPage() {
           <div className="contact-info">
             <a className="contact-box" href="mailto:support@globalmove.com">
               <small>Mail at</small>
-              <p>support@marinecoursebooking.com</p>
+              <p>info@marinecoursebooking.com</p>
             </a>
             <a className="contact-box" href="tel:+919151745693">
               <small>Call us</small>
